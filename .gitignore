@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+.env
+
+# API keys or secrets
+backend/api_secrets.py
+
+# Logs and outputs
+*.log
+*.out
+
+# macOS & Linux system files
+.DS_Store
+
+# Flutter build files
+build/
+.dart_tool/
+.packages
+.pub-cache/
+flutter_*.png
+
+# IDE files
+.vscode/
+.idea/
+
+# Misc
+*.bak
+*.tmp
